@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --stage: #14213d;
+  --paper: #fffdf7;
+  --ink: #101828;
+  --line: #c9c3b0;
+  font-family: "Trebuchet MS", "Segoe UI", ui-rounded, system-ui, sans-serif;
+}
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--stage); color: #f4f1e8; }
+.letters { font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
+@keyframes pop { from { transform: translateY(12px) scale(.96); opacity: 0 } to { transform: none; opacity: 1 } }
+.pop { animation: pop .35s ease-out; }
+@media (prefers-reduced-motion: reduce) { .pop { animation: none; } }

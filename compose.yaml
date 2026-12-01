@@ -1,0 +1,16 @@
+services:
+  live-word-search:
+    build: .
+    container_name: live-word-search
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"
+      LWS_DATA_DIR: /data
+      ADMIN_TOKEN: "troque-por-uma-senha-forte"
+    volumes:
+      - live_word_search_data:/data
+    restart: unless-stopped
+
+volumes:
+  live_word_search_data:
